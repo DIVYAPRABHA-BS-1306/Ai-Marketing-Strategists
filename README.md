@@ -2,6 +2,29 @@
 
 A production-quality, full-stack SaaS platform that analyzes business websites, discovers and benchmarks competitors, synthesizes brand positioning and customer personas, generates differentiated multi-platform strategies (Instagram, Facebook, LinkedIn, Google), builds a 30-day content calendar, recommends SEO keywords, plans campaigns and budgets, evaluates strategies on a deterministic 100-point rubric, compares two competing businesses head-to-head, and exports executive PDF and CSV reports.
 
+## Output
+
+### Dashboard Overview
+![Dashboard Overview](docs/images/dashboard-overview.jpg)
+
+### Business & Competitor Analysis
+![Business & Competitor Analysis](docs/images/business-competitor-analysis.jpg)
+
+### Strategy Evaluation
+![Strategy Evaluation](docs/images/strategy-evaluation.jpg)
+
+### SWOT Analysis
+![SWOT Analysis](docs/images/swot-analysis.jpg)
+
+### Social Media Strategy
+![Social Media Strategy](docs/images/social-media-strategy.jpg)
+
+### SEO Intelligence
+![SEO Intelligence](docs/images/seo-intelligence.jpg)
+
+### Executive Reports & Exports
+![Executive Reports & Exports](docs/images/executive-reports.jpg)
+
 ## Documentation
 
 - [System Architecture](docs/architecture.md)
