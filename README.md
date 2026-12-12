@@ -10,9 +10,6 @@ A production-quality, full-stack SaaS platform that analyzes business websites, 
 ### Business & Competitor Analysis
 ![Business & Competitor Analysis](docs/images/business-competitor-analysis.jpg)
 
-### Strategy Evaluation
-![Strategy Evaluation](docs/images/strategy-evaluation.jpg)
-
 ### SWOT Analysis
 ![SWOT Analysis](docs/images/swot-analysis.jpg)
 
@@ -21,6 +18,9 @@ A production-quality, full-stack SaaS platform that analyzes business websites, 
 
 ### SEO Intelligence
 ![SEO Intelligence](docs/images/seo-intelligence.jpg)
+
+### Strategy Evaluation
+![Strategy Evaluation](docs/images/strategy-evaluation.jpg)
 
 ### Executive Reports & Exports
 ![Executive Reports & Exports](docs/images/executive-reports.jpg)
